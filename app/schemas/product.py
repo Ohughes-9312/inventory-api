@@ -60,7 +60,6 @@ class ProductUpdate(BaseModel):
     quantity_in_stock: int | None = Field(default=None, ge=0)
     reorder_level: int | None = Field(default=None, ge=0)
 
-    
     @field_validator(
         "category_id",
         "sku",
@@ -83,7 +82,6 @@ class ProductUpdate(BaseModel):
         return value
 
 
-
 class ProductResponse(BaseModel):
     product_id: int
     category_id: int
@@ -98,3 +96,4 @@ class ProductResponse(BaseModel):
     reorder_level: int
 
     model_config = ConfigDict(from_attributes=True)
+
