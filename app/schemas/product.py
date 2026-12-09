@@ -96,4 +96,3 @@ class ProductResponse(BaseModel):
     reorder_level: int
 
     model_config = ConfigDict(from_attributes=True)
-
